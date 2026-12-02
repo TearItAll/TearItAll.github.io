@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#e3f1f3"/>
+  <rect x="270" y="160" width="260" height="170" rx="14" fill="none" stroke="#9cc9d0" stroke-width="10"/>
+  <circle cx="330" cy="215" r="20" fill="#9cc9d0"/>
+  <path d="M285 315l75-70 50 45 40-30 65 55z" fill="#9cc9d0"/>
+  <text x="400" y="395" font-family="Inter, sans-serif" font-size="26" fill="#0f6b7a" text-anchor="middle">Screenshot placeholder</text>
+</svg>
